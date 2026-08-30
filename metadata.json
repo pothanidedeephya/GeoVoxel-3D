@@ -1,0 +1,6 @@
+{
+  "name": "GeoVoxel-3D: Unified 3D-ULPIN & Vertical Property Mapping System",
+  "description": "High-tech WebGL GIS 3D Digital Twin Command Dashboard for vertical land records, cadastral 3D-ULPIN mapping, PostGIS volumetric encroachment detection, and sub-surface utility intelligence.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
